@@ -34,11 +34,11 @@ document.addEventListener("DOMContentLoaded", (event) => {
 document.addEventListener("DOMContentLoaded", (event) => {
     console.log("DOM has loaded successfully");
 
-    const button = document.getElementById("submit");
+    const button = document.getElementById("submit-answer");
 
     function checkAnswer(){
 
-        let correctAnswer = 4;
+        let correctAnswer = "4";
         let userInput = document.querySelector('[name="quiz"]:checked');
         let userAnswer = userInput.value
 
@@ -46,9 +46,9 @@ document.addEventListener("DOMContentLoaded", (event) => {
         
 
         if (correctAnswer == userAnswer){
-            feedbackDiv.textContent = "Well Done. I see you genius";
+            feedbackDiv.textContent = "Correct! Well done.";
         } else {
-            feedbackDiv.textContent = "Gotta exercise that muscle brain sugar.";
+            feedbackDiv.textContent = "That's incorrect. Try again!";
         }
 
         
